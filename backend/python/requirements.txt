@@ -1,0 +1,6 @@
+python-dotenv
+langchain-groq
+sympy
+fastapi
+uvicorn[standard]
+pydantic
