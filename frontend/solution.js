@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-    const API_URL = "http://localhost:5000/api/solve";
+    const API_URL = "https://integral-ai-agent-1.onrender.com";
 
     const definiteToggle = document.getElementById("definiteToggle");
     const limitsContainer = document.getElementById("limitsContainer");
