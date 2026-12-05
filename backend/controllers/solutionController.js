@@ -43,7 +43,7 @@ exports.solveExpression = async (req, res) => {
 
         // Forward the request to the Python API
         const pythonResponse = await axios.post(
-            "http://127.0.0.1:8000/solve",
+            `${process.env.PYTHON_API_URL}/solve`,
             {
                 expression: expression.trim(),
                 isDefinite: Boolean(isDefinite),
